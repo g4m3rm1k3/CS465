@@ -15,7 +15,7 @@ const travel = async function (req, res, next) {
     .then((res) => res.json())
     .then((json) => {
         let message = null;
-        if(!json instanceof Array){
+        if(!(json instanceof Array)){
             message = "API lookup error";
             json = [];
         }else{
@@ -23,7 +23,7 @@ const travel = async function (req, res, next) {
                 message = "No trips exist in our database!";
             }
         }
-    res.render('travel', {title: 'Travlr Getaways', trips});
+    res.render('travel', {title: 'Travlr Getaways', trips: json, message});
         
     })
     .catch((err) => res.status(500).send(err.message));
