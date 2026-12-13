@@ -1,0 +1,13 @@
+{
+  // Quiet editor while typing from the lessons: no popups unless asked for.
+  // Suggestions list: off while typing. Press Ctrl+Space to open it on demand.
+  "editor.quickSuggestions": { "other": false, "comments": false, "strings": false },
+  "editor.suggestOnTriggerCharacters": false,
+  // The function-signature box that opens after typing "(". Ctrl+Shift+Space opens it on demand.
+  "editor.parameterHints.enabled": false,
+  // The docs box when the mouse rests on a name. Ctrl+K Ctrl+I shows it on demand.
+  "editor.hover.enabled": false,
+  // Grey "ghost text" completions (AI or editor suggestions).
+  "editor.inlineSuggest.enabled": false
+  // Red squiggles for errors stay on: they catch typos.
+}
