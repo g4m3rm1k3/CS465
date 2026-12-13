@@ -30,6 +30,11 @@ export class TripListingComponent implements OnInit {
     this.router.navigate(['add-trip']);
   }
 
+  public onDeleted(tripCode: string): void {
+    this.trips = this.trips.filter((trip)=> trip.code !== tripCode);
+    this.message = 'There are ' + this.trips.length + ' trips avaialable.';
+  }
+
   private getStuff(): void {
     this.tripDataService.getTrips().subscribe({
       next: (value: any) => {

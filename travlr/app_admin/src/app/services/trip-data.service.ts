@@ -24,6 +24,10 @@ export class TripDataService {
     // console.log('Inside TripDataService::getTrips');
     return this.http.get<Trip[]>(this.url + '/' + tripCode);
   }
+  deleteTrip(tripCode: string): Observable<void>{
+    // console.log('Inside TripDataService::deleteTrips');
+    return this.http.delete<void>(this.url + '/' + tripCode);
+  }
 
   updateTrip(formData: Trip): Observable<Trip> {
     // console.log('Inside TripDataService::addTrips');
