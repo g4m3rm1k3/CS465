@@ -28,5 +28,35 @@
     "perPerson": "1999.00",
     "image": "reef3.jpg",
     "description": "<p>Claire's Reef Donec sed felis risus. Nulla facilisi. Donec a orci tellus, et auctor odio. Fusce ac orci nibh, quis semper arcu. Cras orci neque, euismod et accumsan ac, sagittis molestie lorem. Proin odio sapien, elementum at tempor non.</p><p>Vulputate eget libero. In hac habitasse platea dictumst. Integer purus justo, egestas eu consectetur eu, cursus in tortor. Quisque nec nunc ac mi ultrices iaculis.</p>"
+  },
+  {
+    "code": "PENM270410",
+    "name": "The Great Penmen Paddle-Off",
+    "length": "3 nights / 4 days",
+    "start": "2027-04-10T08:00:00Z",
+    "resort": "Coral Sands, 55 stars",
+    "perPerson": "1.00",
+    "image": "kayak.jpg",
+    "description": "<p>Trade your textbooks for paddles! Join fellow SNHU Penmen for four days of coastal kayaking, questionable paddle technique, beachside lunches, and absolutely no discussion boards due at midnight.</p>"
+  },
+  {
+    "code": "GALR270614",
+    "name": "Penmen Under the Sea: Reef Week",
+    "length": "6 nights / 7 days",
+    "start": "2027-06-14T08:00:00Z",
+    "resort": "Emerald Bay, 23 stars",
+    "perPerson": "12.88",
+    "image": "reef1.jpg",
+    "description": "<p>Who needs a virtual classroom when you have an underwater one? Spend a week exploring Gale Reef with two guided dives a day. Earn absolutely zero academic credits, but gain serious bragging rights. Go Penmen!</p>"
+  },
+  {
+    "code": "CLAR271101",
+    "name": "Claire's Reef: The Final Exam Escape",
+    "length": "4 nights / 5 days",
+    "start": "2027-11-01T08:00:00Z",
+    "resort": "Coral Sands, 5 stars",
+    "perPerson": "189.00",
+    "image": "reef3.jpg",
+    "description": "<p>You've survived the assignments, conquered the deadlines, and passed the exams. Now it's time for Claire's Reef! Enjoy five days of tropical relaxation after the summer crowds disappear, capped off with a spectacular night dive. No proctored exams. No group projects. Just paradise!</p>"
   }
 ]
