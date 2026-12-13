@@ -4,6 +4,11 @@ const router = express.Router(); // Router logic
 
 // This is where we import the conrtrollers we will route
 const tripsController = require("../controllers/trips");
+const authController = require("../controllers/authentication");
+
+router.route("/register").post(authController.register);
+
+router.route('/login').post(authController.login);
 
 // define route for our trips endpoint
 router
