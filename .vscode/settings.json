@@ -6,7 +6,7 @@
   // The function-signature box that opens after typing "(". Ctrl+Shift+Space opens it on demand.
   "editor.parameterHints.enabled": false,
   // The docs box when the mouse rests on a name. Ctrl+K Ctrl+I shows it on demand.
-  "editor.hover.enabled": false,
+  "editor.hover.enabled": "off",
   // Grey "ghost text" completions (AI or editor suggestions).
   "editor.inlineSuggest.enabled": false
   // Red squiggles for errors stay on: they catch typos.
